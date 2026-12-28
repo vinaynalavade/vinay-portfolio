@@ -81,10 +81,13 @@
   --dur-fast: 180ms;
   --dur-base: 300ms;
   --dur-slow: 520ms;
+
+  color-scheme: light;
 }
 
 /* Optional Dark Theme — Warm Editorial Obsidian */
 [data-theme="dark"] {
+  color-scheme: dark;
   --bg: #11110f;
   --bg-elevated: #181815;
   --bg-hover: rgba(241, 239, 233, 0.045);
@@ -160,7 +163,21 @@ svg {
   max-width: 100%;
 }
 
-a {
+a,
+button,
+[role="button"],
+summary,
+input,
+select,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+a,
+a:link,
+a:visited,
+a:active {
   color: inherit;
   text-decoration: none;
 }
@@ -321,28 +338,42 @@ code {
   transition: background-color var(--dur-fast) var(--ease);
 }
 
-.text-link:hover {
+.text-link:hover,
+.text-link:focus-visible {
   color: var(--accent);
 }
 
-.text-link:hover::after {
+.text-link:hover::after,
+.text-link:focus-visible::after {
   background-color: var(--accent);
+}
+
+.text-link:active {
+  color: var(--accent-hover);
+  opacity: 0.85;
+}
+
+.text-link:active::after {
+  background-color: var(--accent-hover);
 }
 
 .arrow {
   display: inline-block;
-  transition: transform var(--dur-base) var(--ease);
+  transition: transform var(--dur-base) var(--ease), color var(--dur-fast) var(--ease);
 }
 
-.text-link:hover .arrow {
+.text-link:hover .arrow,
+.text-link:focus-visible .arrow {
   transform: translateX(3px);
 }
 
-.text-link:hover .arrow-diag {
+.text-link:hover .arrow-diag,
+.text-link:focus-visible .arrow-diag {
   transform: translate(2px, -2px);
 }
 
-.text-link:hover .arrow-down {
+.text-link:hover .arrow-down,
+.text-link:focus-visible .arrow-down {
   transform: translateY(2px);
 }
 
@@ -376,30 +407,50 @@ code {
   transform: translate(2px, -2px);
 }
 
-.btn-primary {
+.btn-primary,
+.btn-primary:link,
+.btn-primary:visited {
   background-color: var(--ink);
   color: var(--bg);
   border: 1px solid var(--ink);
 }
 
-.btn-primary:hover {
+.btn-primary:hover,
+.btn-primary:focus-visible {
   background-color: var(--accent);
   border-color: var(--accent);
   color: var(--on-accent);
   transform: translateY(-1px);
 }
 
-.btn-outline {
+.btn-primary:active {
+  background-color: var(--accent-hover);
+  border-color: var(--accent-hover);
+  color: var(--on-accent);
+  transform: translateY(0) scale(0.985);
+}
+
+.btn-outline,
+.btn-outline:link,
+.btn-outline:visited {
   background-color: transparent;
   color: var(--ink);
   border: 1px solid var(--line-strong);
 }
 
-.btn-outline:hover {
+.btn-outline:hover,
+.btn-outline:focus-visible {
   border-color: var(--accent);
   color: var(--accent);
   background-color: var(--accent-soft);
   transform: translateY(-1px);
+}
+
+.btn-outline:active {
+  border-color: var(--accent-hover);
+  color: var(--accent-hover);
+  background-color: var(--accent-soft);
+  transform: translateY(0) scale(0.985);
 }
 
 .btn-sm {
@@ -474,12 +525,20 @@ code {
   transition: color var(--dur-fast) var(--ease);
 }
 
-.wordmark:hover {
+.wordmark:hover,
+.wordmark:focus-visible {
   color: var(--accent);
 }
 
-.wordmark:hover .wordmark-last {
+.wordmark:hover .wordmark-last,
+.wordmark:focus-visible .wordmark-last {
   color: var(--accent);
+}
+
+.wordmark:active,
+.wordmark:active .wordmark-last {
+  color: var(--accent-hover);
+  opacity: 0.85;
 }
 
 /* Right Controls */
@@ -498,12 +557,18 @@ code {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  transition: color var(--dur-fast) var(--ease), background-color var(--dur-fast) var(--ease);
+  transition: color var(--dur-fast) var(--ease), background-color var(--dur-fast) var(--ease), transform var(--dur-fast) var(--ease);
 }
 
 .theme-btn:hover {
   color: var(--ink);
   background-color: var(--bg-hover);
+}
+
+.theme-btn:active {
+  color: var(--accent);
+  background-color: var(--accent-soft);
+  transform: scale(0.95);
 }
 
 /* Refined Three-Line Menu Trigger */
@@ -517,11 +582,17 @@ code {
   border-radius: var(--radius);
   color: var(--ink);
   position: relative;
-  transition: background-color var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease);
+  transition: background-color var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease), transform var(--dur-fast) var(--ease);
 }
 
 .menu-toggle:hover {
   background-color: var(--bg-hover);
+}
+
+.menu-toggle:active {
+  color: var(--accent);
+  background-color: var(--accent-soft);
+  transform: scale(0.96);
 }
 
 .menu-bars {
@@ -652,6 +723,14 @@ code {
   background-color: var(--bg-hover);
 }
 
+.overlay-nav-link:active {
+  background-color: var(--accent-soft);
+}
+
+.overlay-nav-link:focus-visible {
+  outline-offset: -2px;
+}
+
 .overlay-num {
   font-family: var(--font-mono);
   font-size: var(--fs-xs);
@@ -730,15 +809,22 @@ code {
   gap: var(--s-3) var(--s-5);
 }
 
-.overlay-meta-link {
+.overlay-meta-link,
+.overlay-meta-link:link,
+.overlay-meta-link:visited {
   font-family: var(--font-mono);
   font-size: var(--fs-xs);
   color: var(--ink-muted);
   transition: color var(--dur-fast) var(--ease);
 }
 
-.overlay-meta-link:hover {
+.overlay-meta-link:hover,
+.overlay-meta-link:focus-visible {
   color: var(--accent);
+}
+
+.overlay-meta-link:active {
+  color: var(--accent-hover);
 }
 
 /* ==========================================================================
@@ -949,6 +1035,15 @@ code {
   background-color: var(--bg-hover);
 }
 
+.directory-row:active {
+  background-color: var(--accent-soft);
+}
+
+.directory-row:focus-visible {
+  outline-offset: -2px;
+  background-color: var(--bg-hover);
+}
+
 .directory-idx {
   font-family: var(--font-mono);
   font-size: var(--fs-xs);
@@ -963,7 +1058,8 @@ code {
   transition: color var(--dur-fast) var(--ease), transform var(--dur-base) var(--ease);
 }
 
-.directory-row:hover .directory-title {
+.directory-row:hover .directory-title,
+.directory-row:focus-visible .directory-title {
   color: var(--accent);
   transform: translateX(3px);
 }
@@ -980,7 +1076,8 @@ code {
   transition: color var(--dur-fast) var(--ease), transform var(--dur-base) var(--ease);
 }
 
-.directory-row:hover .directory-arrow {
+.directory-row:hover .directory-arrow,
+.directory-row:focus-visible .directory-arrow {
   color: var(--accent);
   transform: translate(3px, -3px);
 }
@@ -1188,7 +1285,9 @@ code {
   border-top: 1px solid var(--line);
 }
 
-.case-nav-link {
+.case-nav-link,
+.case-nav-link:link,
+.case-nav-link:visited {
   display: flex;
   align-items: baseline;
   gap: 0.65rem;
@@ -1205,10 +1304,15 @@ code {
 }
 
 .case-nav-link:hover,
+.case-nav-link:focus-visible,
 .case-nav-link.is-active {
   color: var(--ink);
   font-weight: 600;
   padding-left: 0.35rem;
+}
+
+.case-nav-link:active {
+  color: var(--accent-hover);
 }
 
 .case-nav-link.is-active span:first-child {
@@ -1583,7 +1687,9 @@ code {
   gap: var(--s-4);
 }
 
-.chapter-next {
+.chapter-next,
+.chapter-next:link,
+.chapter-next:visited {
   display: inline-flex;
   align-items: center;
   gap: var(--s-3);
@@ -1591,14 +1697,21 @@ code {
   font-weight: 600;
   letter-spacing: -0.02em;
   color: var(--ink);
-  transition: color var(--dur-fast) var(--ease);
+  transition: color var(--dur-fast) var(--ease), opacity var(--dur-fast) var(--ease);
 }
 
-.chapter-next:hover {
+.chapter-next:hover,
+.chapter-next:focus-visible {
   color: var(--accent);
 }
 
-.chapter-next:hover .arrow {
+.chapter-next:active {
+  color: var(--accent-hover);
+  opacity: 0.85;
+}
+
+.chapter-next:hover .arrow,
+.chapter-next:focus-visible .arrow {
   transform: translateX(4px);
 }
 
@@ -1651,7 +1764,9 @@ code {
   color: var(--ink-muted);
 }
 
-.contact-row-value {
+.contact-row-value,
+a.contact-row-value:link,
+a.contact-row-value:visited {
   font-size: clamp(0.95rem, 1.25vw, 1.0625rem);
   font-weight: 500;
   color: var(--ink);
@@ -1659,11 +1774,18 @@ code {
   transition: color var(--dur-fast) var(--ease);
 }
 
-a.contact-row-value:hover {
+a.contact-row-value:hover,
+a.contact-row-value:focus-visible {
   color: var(--accent);
 }
 
-.contact-row-action {
+a.contact-row-value:active {
+  color: var(--accent-hover);
+}
+
+.contact-row-action,
+a.contact-row-action:link,
+a.contact-row-action:visited {
   display: inline-flex;
   align-items: center;
   justify-content: flex-end;
@@ -1676,15 +1798,24 @@ a.contact-row-value:hover {
 }
 
 a.contact-row-action:hover,
-button.contact-row-action:hover {
+a.contact-row-action:focus-visible,
+button.contact-row-action:hover,
+button.contact-row-action:focus-visible {
   color: var(--accent);
 }
 
-a.contact-row-action:hover .arrow-diag {
+a.contact-row-action:active,
+button.contact-row-action:active {
+  color: var(--accent-hover);
+}
+
+a.contact-row-action:hover .arrow-diag,
+a.contact-row-action:focus-visible .arrow-diag {
   transform: translate(2px, -2px);
 }
 
-.contact-row:has(a.contact-row-value:hover) .contact-row-action .arrow-diag {
+.contact-row:has(a.contact-row-value:hover) .contact-row-action .arrow-diag,
+.contact-row:has(a.contact-row-value:focus-visible) .contact-row-action .arrow-diag {
   color: var(--accent);
   transform: translate(2px, -2px);
 }
@@ -1702,13 +1833,22 @@ a.contact-row-action:hover .arrow-diag {
   transition:
     color var(--dur-fast) var(--ease),
     border-color var(--dur-fast) var(--ease),
-    background-color var(--dur-fast) var(--ease);
+    background-color var(--dur-fast) var(--ease),
+    transform var(--dur-fast) var(--ease);
 }
 
-.copy-email-btn:hover {
+.copy-email-btn:hover,
+.copy-email-btn:focus-visible {
   color: var(--accent);
   border-color: var(--accent);
   background-color: var(--accent-soft);
+}
+
+.copy-email-btn:active {
+  color: var(--accent-hover);
+  border-color: var(--accent-hover);
+  background-color: var(--accent-soft);
+  transform: scale(0.97);
 }
 
 .copy-email-btn.is-copied {
@@ -1757,14 +1897,21 @@ a.contact-row-action:hover .arrow-diag {
   gap: var(--s-2) var(--s-5);
 }
 
-.footer-nav a {
+.footer-nav a,
+.footer-nav a:link,
+.footer-nav a:visited {
   font-size: var(--fs-xs);
   color: var(--ink-muted);
   transition: color var(--dur-fast) var(--ease);
 }
 
-.footer-nav a:hover {
+.footer-nav a:hover,
+.footer-nav a:focus-visible {
   color: var(--ink);
+}
+
+.footer-nav a:active {
+  color: var(--accent);
 }
 
 /* 404 Page */
