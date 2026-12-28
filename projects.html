@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Independent Projects — Vinay Nalavade</title>
+  <meta name="description"
+    content="Independent software projects built outside regular employment by Vinay Nalavade, featuring Leaf — an offline-first Android personal expense tracker developed with AI assistance.">
+  <link rel="canonical" href="https://vinaynalavade.netlify.app/projects.html">
+  <meta name="robots" content="index, follow">
+
+  <meta property="og:title" content="Independent Projects — Vinay Nalavade">
+  <meta property="og:description"
+    content="Self-directed software projects built outside employment, including Leaf — an offline-first Android expense tracker.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vinaynalavade.netlify.app/projects.html">
+  <meta property="og:image" content="https://vinaynalavade.netlify.app/assets/vinay-profile.jpg">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Independent Projects — Vinay Nalavade">
+  <meta name="twitter:description"
+    content="Self-directed software projects built outside employment, including Leaf — an offline-first Android expense tracker.">
+  <meta name="twitter:image" content="https://vinaynalavade.netlify.app/assets/vinay-profile.jpg">
+
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('portfolio_theme');
+        if (t === 'dark' || t === 'light') {
+          document.documentElement.setAttribute('data-theme', t);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="icon" type="image/svg+xml" href="favicon-light.svg" media="(prefers-color-scheme: light)">
+  <link rel="icon" type="image/svg+xml" href="favicon-dark.svg" media="(prefers-color-scheme: dark)">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="wordmark" aria-label="Vinay Nalavade — Home">
+        <span>Vinay</span>
+        <span class="wordmark-last">Nalavade</span>
+      </a>
+
+      <div class="nav-controls">
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Switch to dark theme"></button>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-overlay">
+          <span class="menu-bars" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Full-Screen Editorial Navigation Overlay -->
+  <nav id="nav-overlay" class="nav-overlay" aria-label="Site Navigation" aria-hidden="true">
+    <div class="container nav-overlay-inner">
+      <div class="overlay-nav-list">
+        <a href="index.html" class="overlay-nav-link">
+          <span class="overlay-num">01</span>
+          <span class="overlay-title">Home</span>
+          <span class="overlay-trail" aria-hidden="true">&rarr;</span>
+        </a>
+        <a href="experience.html" class="overlay-nav-link">
+          <span class="overlay-num">02</span>
+          <span class="overlay-title">Experience</span>
+          <span class="overlay-trail" aria-hidden="true">&rarr;</span>
+        </a>
+        <a href="work.html" class="overlay-nav-link">
+          <span class="overlay-num">03</span>
+          <span class="overlay-title">Featured Work</span>
+          <span class="overlay-trail" aria-hidden="true">&rarr;</span>
+        </a>
+        <a href="skills.html" class="overlay-nav-link">
+          <span class="overlay-num">04</span>
+          <span class="overlay-title">Technical Skills</span>
+          <span class="overlay-trail" aria-hidden="true">&rarr;</span>
+        </a>
+        <a href="education.html" class="overlay-nav-link">
+          <span class="overlay-num">05</span>
+          <span class="overlay-title">Education & Certifications</span>
+          <span class="overlay-trail" aria-hidden="true">&rarr;</span>
+        </a>
+        <a href="projects.html" class="overlay-nav-link" aria-current="page">
+          <span class="overlay-num">06</span>
+          <span class="overlay-title">Independent Projects</span>
+          <span class="overlay-trail" aria-hidden="true">Current</span>
+        </a>
+        <a href="#contact" class="overlay-nav-link">
+          <span class="overlay-num">07</span>
+          <span class="overlay-title">Contact</span>
+          <span class="overlay-trail" aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+
+      <div class="overlay-footer">
+        <div class="overlay-socials">
+          <a href="VinayNalavade_Resume.pdf" class="btn btn-outline btn-sm" download>
+            <span>Resume (PDF)</span>
+            <span class="arrow arrow-down" aria-hidden="true">&#8595;</span>
+          </a>
+          <a href="https://www.linkedin.com/in/vinaynalavade/" class="overlay-meta-link" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
+          <a href="https://github.com/vinaynalavade" class="overlay-meta-link" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+          <a href="mailto:vinaynalavade0704@gmail.com" class="overlay-meta-link">vinaynalavade0704@gmail.com</a>
+        </div>
+        <span class="overlay-meta-link">Pune, India</span>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="eyebrow anim-in">
+          <span class="eyebrow-num">05</span>
+          <span>Independent Projects</span>
+        </div>
+        <h1 class="page-hero-title anim-in anim-d1">Outside regular employment.</h1>
+        <p class="page-hero-lead anim-in anim-d2">
+          Personal software work kept clearly separate from client engagements and employer projects — built to solve everyday problems and learn by shipping.
+        </p>
+      </div>
+    </section>
+
+    <!-- FEATURED INDEPENDENT PROJECT: LEAF (MASTER 260PX RAIL) -->
+    <section class="section" aria-labelledby="leaf-heading">
+      <div class="container">
+        <div class="rail-grid" data-reveal>
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow-num">01</span>
+              <span>Android App</span>
+            </div>
+            <h2 class="rail-heading">Personal finance</h2>
+            <p class="rail-copy">
+              Offline-first expense tracking built for privacy and simplicity without cloud accounts.
+            </p>
+            <div class="rail-action">
+              <a href="https://github.com/vinaynalavade/Leaf" class="btn btn-outline btn-sm" target="_blank" rel="noopener noreferrer">
+                <span>View on GitHub</span>
+                <span class="arrow arrow-diag" aria-hidden="true">&#8599;</span>
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h3 id="leaf-heading" class="indie-title">Leaf — Personal Expense Tracker</h3>
+            <p class="indie-lead">
+              An offline-first Android expense tracking app built so personal financial records stay private on the device, work without account sign-up, and stay simple to record every day.
+            </p>
+            <p class="indie-body">
+              I came up with the idea for Leaf because I wanted a straightforward personal finance app without mandatory cloud accounts or clutter. The app focuses on local storage, tracking cash and bank transactions, splitting bills, monitoring budgets, and keeping balances accurate using integer subunit calculations.
+            </p>
+
+            <div class="indie-callout">
+              <h4 class="indie-callout-title">Development Approach — Honest Note on AI Assistance</h4>
+              <p>
+                I originated the product idea, defined the requirements and features, decided how the app should work, and tested each feature iteratively. I did not write every line of code manually — I used AI tools as a coding and troubleshooting partner to implement the application while I reviewed outputs, caught issues, and guided all product decisions.
+              </p>
+            </div>
+
+            <div class="indie-meta-grid">
+              <div class="indie-meta-group">
+                <h3>My Contributions</h3>
+                <ul class="indie-meta-list">
+                  <li>Product idea &amp; vision</li>
+                  <li>Requirements &amp; feature planning</li>
+                  <li>AI-assisted build direction</li>
+                  <li>Testing &amp; iterative debugging</li>
+                  <li>Product &amp; UX decisions</li>
+                </ul>
+              </div>
+
+              <div class="indie-meta-group">
+                <h3>Core Features</h3>
+                <ul class="indie-meta-list">
+                  <li>100% offline-first storage</li>
+                  <li>Cash &amp; bank tracking</li>
+                  <li>Bill splitting &amp; budgets</li>
+                  <li>Subunit-integer precision</li>
+                  <li>Widgets &amp; local backups</li>
+                </ul>
+              </div>
+
+              <div class="indie-meta-group">
+                <h3>Technology Stack</h3>
+                <ul class="indie-meta-list">
+                  <li>Kotlin / Java</li>
+                  <li>Jetpack Compose</li>
+                  <li>Room DB (SQLite)</li>
+                  <li>DataStore</li>
+                  <li>Material 3</li>
+                </ul>
+              </div>
+            </div>
+
+            <p class="indie-disclaimer">
+              Leaf is an independent personal project and is not affiliated with any current or previous employer.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OPEN-SOURCE QA REPOSITORY POINTER -->
+    <section class="section" aria-labelledby="oss-heading">
+      <div class="container">
+        <div class="rail-grid" data-reveal>
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow-num">02</span>
+              <span>Also on GitHub</span>
+            </div>
+            <h2 id="oss-heading" class="rail-heading">QA repository</h2>
+            <p class="rail-copy">
+              My open-source Selenium Java framework is documented in full on the Work page.
+            </p>
+          </div>
+
+          <div class="directory">
+            <a href="work.html#framework" class="directory-row">
+              <span class="directory-idx">02</span>
+              <span class="directory-title">Selenium Java Automation Framework</span>
+              <span class="directory-hint">Java, TestNG, Maven, POM</span>
+              <span class="directory-arrow" aria-hidden="true">&#8599;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER NAVIGATION -->
+    <section class="chapter-band" aria-label="Related page">
+      <div class="container">
+        <div class="chapter-link-row">
+          <span class="eyebrow">Back to Start</span>
+          <a href="index.html" class="chapter-next">
+            <span>Home Overview</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- GLOBAL CONTACT BAND -->
+    <section id="contact" class="contact-band" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="rail-grid" data-reveal>
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>Contact</span>
+            </div>
+          </div>
+
+          <div>
+            <h2 id="contact-heading" class="contact-headline">Let's connect and talk about quality engineering.</h2>
+            <p class="contact-copy">
+              Reach out anytime regarding software quality, automation engineering, or relevant professional conversations.
+            </p>
+
+            <div class="contact-rows">
+              <div class="contact-row">
+                <span class="contact-row-label">Email</span>
+                <a href="mailto:vinaynalavade0704@gmail.com" class="contact-row-value">vinaynalavade0704@gmail.com</a>
+                <button type="button" class="copy-email-btn" data-copy-email="vinaynalavade0704@gmail.com" aria-label="Copy email address">
+                  <span data-copy-label>Copy</span>
+                </button>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-row-label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/vinaynalavade/" class="contact-row-value" target="_blank" rel="noopener noreferrer">linkedin.com/in/vinaynalavade</a>
+                <a href="https://www.linkedin.com/in/vinaynalavade/" class="contact-row-action" target="_blank" rel="noopener noreferrer" aria-label="Open LinkedIn profile in a new tab">
+                  <span class="arrow arrow-diag" aria-hidden="true">&#8599;</span>
+                </a>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-row-label">GitHub</span>
+                <a href="https://github.com/vinaynalavade" class="contact-row-value" target="_blank" rel="noopener noreferrer">github.com/vinaynalavade</a>
+                <a href="https://github.com/vinaynalavade" class="contact-row-action" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub profile in a new tab">
+                  <span class="arrow arrow-diag" aria-hidden="true">&#8599;</span>
+                </a>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-row-label">Phone</span>
+                <a href="tel:+919359345433" class="contact-row-value">+91 93593 45433</a>
+                <a href="tel:+919359345433" class="contact-row-action" aria-label="Call +91 93593 45433">
+                  <span>Call</span>
+                  <span class="arrow arrow-diag" aria-hidden="true">&#8599;</span>
+                </a>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-row-label">Location</span>
+                <span class="contact-row-value">Pune, India</span>
+                <span class="contact-row-action" aria-hidden="true"></span>
+              </div>
+            </div>
+
+            <div class="contact-resume-row">
+              <a href="VinayNalavade_Resume.pdf" class="text-link" download>
+                <span>Download Resume (PDF)</span>
+                <span class="arrow arrow-down" aria-hidden="true">&#8595;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Vinay Nalavade</strong> &middot; Quality Assurance Engineer &middot; &copy; 2026
+      </div>
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <a href="index.html">Home</a>
+        <a href="experience.html">Experience</a>
+        <a href="work.html">Work</a>
+        <a href="skills.html">Skills</a>
+        <a href="education.html">Education</a>
+        <a href="projects.html">Independent Projects</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

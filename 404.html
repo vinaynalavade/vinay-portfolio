@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Not Found — Vinay Nalavade</title>
+  <meta name="robots" content="noindex, follow">
+
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('portfolio_theme');
+        if (t === 'dark' || t === 'light') {
+          document.documentElement.setAttribute('data-theme', t);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="icon" type="image/svg+xml" href="favicon-light.svg" media="(prefers-color-scheme: light)">
+  <link rel="icon" type="image/svg+xml" href="favicon-dark.svg" media="(prefers-color-scheme: dark)">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="wordmark" aria-label="Vinay Nalavade — Home">
+        <span>Vinay</span>
+        <span class="wordmark-last">Nalavade</span>
+      </a>
+
+      <div class="nav-controls">
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Switch to dark theme"></button>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-overlay">
+          <span class="menu-bars" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Full-Screen Editorial Navigation Overlay -->
+  <nav id="nav-overlay" class="nav-overlay" aria-label="Site Navigation" aria-hidden="true">
+    <div class="container nav-overlay-inner">
+      <div class="overlay-nav-list">
+        <a href="index.html" class="overlay-nav-link">
+          <span class="overlay-num">01</span>
+          <span class="overlay-title">Home</span>
+          <span class="overlay-trail" aria-hidden="true">&rarr;</span>
+        </a>
+        <a href="experience.html" class="overlay-nav-link">
+          <span class="overlay-num">02</span>
+          <span class="overlay-title">Experience</span>
+          <span class="overlay-trail" aria-hidden="true">&rarr;</span>
+        </a>
+        <a href="work.html" class="overlay-nav-link">
+          <span class="overlay-num">03</span>
+          <span class="overlay-title">Featured Work</span>
+          <span class="overlay-trail" aria-hidden="true">&rarr;</span>
+        </a>
+        <a href="skills.html" class="overlay-nav-link">
+          <span class="overlay-num">04</span>
+          <span class="overlay-title">Technical Skills</span>
+          <span class="overlay-trail" aria-hidden="true">&rarr;</span>
+        </a>
+        <a href="education.html" class="overlay-nav-link">
+          <span class="overlay-num">05</span>
+          <span class="overlay-title">Education & Certifications</span>
+          <span class="overlay-trail" aria-hidden="true">&rarr;</span>
+        </a>
+        <a href="projects.html" class="overlay-nav-link">
+          <span class="overlay-num">06</span>
+          <span class="overlay-title">Independent Projects</span>
+          <span class="overlay-trail" aria-hidden="true">&rarr;</span>
+        </a>
+        <a href="index.html#contact" class="overlay-nav-link">
+          <span class="overlay-num">07</span>
+          <span class="overlay-title">Contact</span>
+          <span class="overlay-trail" aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+
+      <div class="overlay-footer">
+        <div class="overlay-socials">
+          <a href="VinayNalavade_Resume.pdf" class="btn btn-outline btn-sm" download>
+            <span>Resume (PDF)</span>
+            <span class="arrow arrow-down" aria-hidden="true">&#8595;</span>
+          </a>
+          <a href="https://www.linkedin.com/in/vinaynalavade/" class="overlay-meta-link" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
+          <a href="https://github.com/vinaynalavade" class="overlay-meta-link" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+          <a href="mailto:vinaynalavade0704@gmail.com" class="overlay-meta-link">vinaynalavade0704@gmail.com</a>
+        </div>
+        <span class="overlay-meta-link">Pune, India</span>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <div class="container notfound-wrap">
+      <div class="eyebrow anim-in">
+        <span class="eyebrow-num">404</span>
+        <span>Not Found</span>
+      </div>
+      <h1 class="notfound-title anim-in anim-d1">This page doesn't exist.</h1>
+      <p class="notfound-copy anim-in anim-d2">
+        The link may have moved during the multi-page portfolio redesign. Head back home or jump straight to my case studies.
+      </p>
+      <div class="notfound-actions anim-in anim-d3">
+        <a href="index.html" class="btn btn-primary">Back to Home</a>
+        <a href="work.html" class="btn btn-outline">View Work</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Vinay Nalavade</strong> &middot; Quality Assurance Engineer &middot; &copy; 2026
+      </div>
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <a href="index.html">Home</a>
+        <a href="experience.html">Experience</a>
+        <a href="work.html">Work</a>
+        <a href="skills.html">Skills</a>
+        <a href="education.html">Education</a>
+        <a href="projects.html">Independent Projects</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,69 +1,42 @@
 # Vinay Nalavade — QA Engineer Portfolio
 
-Personal portfolio website and online resume showcasing my QA engineering background, manual and automation testing experience, featured enterprise case studies, and independent projects.
+Multi-page personal portfolio website built with vanilla HTML, CSS, and JavaScript. Designed in a minimal, editorial layout with warm neutral paper tones, deep charcoal typography, and a single forest-green accent.
 
-- **Live Website:** [https://vinaynalavade.github.io/vinay-portfolio/](https://vinaynalavade.github.io/vinay-portfolio/)
-- **GitHub Repository:** [https://github.com/vinaynalavade/vinay-portfolio](https://github.com/vinaynalavade/vinay-portfolio)
+- **Live Website:** [https://vinaynalavade.netlify.app/](https://vinaynalavade.netlify.app/)
+- **GitHub Pages Mirror:** [https://vinaynalavade.github.io/vinay-portfolio/](https://vinaynalavade.github.io/vinay-portfolio/)
+- **Repository:** [https://github.com/vinaynalavade/vinay-portfolio](https://github.com/vinaynalavade/vinay-portfolio)
 
 ---
 
 ## About Me
 
-I am a QA Engineer with nearly 4 years of experience testing web applications across Banking, Insurance, and E-Commerce domains.
-
-- **Testing Capabilities:** Manual testing, functional testing, regression testing, smoke testing, integration testing, and UAT.
-- **Automation:** Selenium WebDriver with Java, TestNG, Maven, and Page Object Model (POM).
-- **Backend & Data:** REST API testing using Postman, data validation using SQL, and automation scripting with Python.
-- **Process:** Agile/Scrum sprint cycles, test planning, test case authoring, defect tracking in Jira, and Jenkins build job execution.
+I am a **Quality Analyst at Simplify Healthcare** (joined 21 December 2026) with nearly 4 years of QA engineering experience across banking, insurance, and retail e-commerce web applications. My work combines manual testing, Selenium WebDriver automation with Java, REST API checks in Postman, SQL data validation, and Python-based data reconciliation.
 
 ---
 
-## Technologies Used to Build This Site
+## Site Architecture
 
-This website is built with vanilla web technologies without any external frameworks or runtime dependencies:
+This portfolio is organized into six dedicated pages sharing a single global navigation bar, footer, stylesheet, and lightweight JavaScript file:
 
-- **HTML5:** Semantic markup, accessible navigation, and ARIA labels.
-- **CSS3:** Custom properties (CSS variables), responsive grid and flexbox layouts, fluid typography, and dark/light theme styling.
-- **JavaScript (Vanilla):** Light/dark theme toggle with persistent storage, mobile navigation drawer, and an interactive recruiter focus filter.
-
----
-
-## What the Website Includes
-
-- **Hero & Candidate Summary:** Professional headline, key testing strengths, summary card, and direct contact actions.
-- **About Me:** Core testing principles and approach to software quality assurance.
-- **Work Experience:** Detailed professional experience across Unizen Technologies (client: Infosys) and Eureka Outsourcing Solutions (client: ICICI Prudential Life Insurance), with an interactive focus filter to view duties by technical competency.
-- **Featured Projects & Case Studies:** In-depth breakdown of enterprise QA engagements and the standalone test automation framework.
-- **Technical Skills:** Categorized breakdown of tools, frameworks, programming languages, and methodologies.
-- **Education & Certifications:** Academic background (B.Tech in Computer Science, Diploma in Computer Technology) and testing certifications from QSpiders.
-- **Independent Projects:** Overview of Leaf, an offline-first Android expense tracker conceived and built with AI assistance.
-- **Resume Download:** Direct link to download my latest PDF resume (`VinayNalavade_Resume.pdf`).
-- **Theme Toggle:** Persistent light/dark mode switch.
+| Page | File | Purpose |
+| :--- | :--- | :--- |
+| Home | `index.html` | Minimal overview, current role at Simplify Healthcare, and previews of each section |
+| Experience | `experience.html` | Complete career timeline starting with Simplify Healthcare |
+| Work | `work.html` | Detailed case studies (LOS, Commission Validation, E-Commerce OMS, Selenium Framework) |
+| Skills | `skills.html` | Structured typographic index of verified tools and capabilities |
+| Education | `education.html` | Academic degrees (B.Tech, Diploma) and testing certifications |
+| Independent Projects | `projects.html` | Personal software work outside employment (Leaf Android expense tracker) |
+| 404 | `404.html` | Custom fallback page matching the global layout |
 
 ---
 
-## Projects Featured
+## Technical Details
 
-### Enterprise QA Case Studies
-1. **Loan Origination System (LOS) — Banking Domain**
-   - End-to-end testing across customer KYC, credit checks, document verification, approval hierarchy, and loan disbursement.
-   - Designed 150+ test scenarios, automated core regression workflows with Selenium and TestNG, tested REST APIs with Postman, and logged defects in Jira.
-2. **Commission Validation Automation — Insurance Domain (ICICI Prudential Life Insurance)**
-   - Replaced manual spreadsheet verification with Python scripts to calculate and reconcile commission deductions across 8–10 policy rules.
-   - Reduced verification effort by ~70% and extracted enterprise datasets from SAP BusinessObjects and Life Asia for IRDAI compliance.
-3. **E-Commerce Order Management System (OMS) — Retail Domain**
-   - Functional and regression testing for product ordering, inventory updates, payment status, shipment tracking, and returns.
-   - Automated regression test suites using Selenium WebDriver and Fireflink, tested API endpoints with Postman, and verified database transactions using SQL.
-
-### Test Automation Framework
-- **[Selenium Java Automation Framework](https://github.com/vinaynalavade/qa-automation-framework)**
-  - Standalone UI test automation framework built independently from scratch using Java, Selenium WebDriver, TestNG, and Maven.
-  - Implements Page Object Model (POM), DriverFactory for clean browser initialization, explicit waits for web elements, JSON-based test data loading, and Extent Reports with screenshot capture on failure.
-
-### Independent Software Projects
-- **[Leaf — Personal Expense Tracker](https://github.com/vinaynalavade/Leaf)**
-  - An offline-first Android personal expense tracker built to keep financial data private on the device without requiring account sign-up.
-  - Conceived the product idea, planned requirements and features, and used AI tools as a coding and troubleshooting partner to build and refine the application.
+- **HTML5:** Semantic landmarks, Open Graph / Twitter metadata, Schema.org `Person` JSON-LD, canonical URLs, `sitemap.xml`, and `robots.txt`.
+- **CSS3:** Custom properties for warm light (default) and optional obsidian dark themes, responsive 12-column editorial grid, `@view-transition` cross-document fade support, and `prefers-reduced-motion` handling.
+- **Typography:** `Manrope` (display, UI, body) and `JetBrains Mono` (indices, dates, micro-labels).
+- **JavaScript:** Sticky scroll header state, accessible mobile drawer with Escape/Tab focus handling, theme persistence via `localStorage`, subtle `IntersectionObserver` scroll reveals, case-study index scroll spy, and one-click copy-email feedback.
+- **Dependencies:** None (no build step, bundler, or frontend framework).
 
 ---
 
@@ -72,56 +45,44 @@ This website is built with vanilla web technologies without any external framewo
 ```text
 vinay-portfolio/
 ├── assets/
-│   └── vinay-profile.jpg         # Profile photograph
-├── favicon-dark.svg              # Dark theme favicon
-├── favicon-light.svg             # Light theme favicon
-├── index.html                    # Main portfolio page
-├── README.md                     # Project documentation
-├── script.js                     # Theme toggle, mobile menu, and filter interactions
-├── style.css                     # Responsive styling and theme variables
-└── VinayNalavade_Resume.pdf      # Downloadable PDF resume
+│   └── vinay-profile.jpg
+├── 404.html
+├── education.html
+├── experience.html
+├── favicon-dark.svg
+├── favicon-light.svg
+├── index.html
+├── projects.html
+├── README.md
+├── robots.txt
+├── script.js
+├── sitemap.xml
+├── skills.html
+├── style.css
+├── VinayNalavade_Resume.pdf
+└── work.html
 ```
 
 ---
 
 ## Running Locally
 
-Because this project uses vanilla HTML, CSS, and JavaScript, no build steps, compilers, or package managers (such as npm) are needed.
+Open `index.html` directly in a browser, or run a simple local static server:
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/vinaynalavade/vinay-portfolio.git
-   cd vinay-portfolio
-   ```
+```bash
+python -m http.server 8000
+```
 
-2. Open the site in your browser:
-   - Double-click `index.html` to open it directly in any browser, or
-   - Start a local development server using Python:
-     ```bash
-     python -m http.server 8000
-     ```
-     Then open `http://localhost:8000` in your browser.
+Then visit `http://localhost:8000`.
 
 ---
 
-## Deployment
+## Contact
 
-This website is automatically deployed via **GitHub Pages** from the `main` branch. Any updates pushed to `main` go live at:
-
-[https://vinaynalavade.github.io/vinay-portfolio/](https://vinaynalavade.github.io/vinay-portfolio/)
-
----
-
-## Contact Information
-
-- **Name:** Vinay Nalavade
-- **Role:** QA Engineer
-- **Location:** Pune, Maharashtra, India
 - **Email:** [vinaynalavade0704@gmail.com](mailto:vinaynalavade0704@gmail.com)
 - **LinkedIn:** [linkedin.com/in/vinaynalavade](https://www.linkedin.com/in/vinaynalavade/)
 - **GitHub:** [github.com/vinaynalavade](https://github.com/vinaynalavade)
 - **Phone:** +91 93593 45433
+- **Location:** Pune, Maharashtra, India
 
----
-
-&copy; 2026 Vinay Nalavade. All rights reserved.
+&copy; 2026 Vinay Nalavade.
