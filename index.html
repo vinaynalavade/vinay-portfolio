@@ -15,14 +15,16 @@
     content="Building confidence in software through thoughtful testing, automation and reliable quality engineering.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://vinaynalavade.netlify.app/">
-  <meta property="og:image" content="https://vinaynalavade.netlify.app/assets/vinay-profile.jpg">
+  <meta property="og:image" content="https://vinaynalavade.netlify.app/assets/vinay-headshot.jpg">
   <meta property="og:site_name" content="Vinay Nalavade">
+  <meta property="og:locale" content="en_IN">
+  <meta name="theme-color" content="#f7f6f2">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Vinay Nalavade — Quality Assurance Engineer">
   <meta name="twitter:description"
     content="Building confidence in software through thoughtful testing, automation and reliable quality engineering.">
-  <meta name="twitter:image" content="https://vinaynalavade.netlify.app/assets/vinay-profile.jpg">
+  <meta name="twitter:image" content="https://vinaynalavade.netlify.app/assets/vinay-headshot.jpg">
 
   <script type="application/ld+json">
   {
@@ -75,11 +77,12 @@
     })();
   </script>
 
+  <link rel="icon" type="image/svg+xml" href="favicon-light.svg">
   <link rel="icon" type="image/svg+xml" href="favicon-light.svg" media="(prefers-color-scheme: light)">
   <link rel="icon" type="image/svg+xml" href="favicon-dark.svg" media="(prefers-color-scheme: dark)">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 
@@ -94,97 +97,65 @@
         <span class="wordmark-last">Nalavade</span>
       </a>
 
-      <div class="nav-controls">
+      <div class="nav-right">
+        <nav class="nav-primary" aria-label="Primary Navigation">
+          <ul class="nav-links">
+            <li><a href="index.html" class="nav-link" aria-current="page">Home</a></li>
+            <li><a href="experience.html" class="nav-link">Experience</a></li>
+            <li><a href="work.html" class="nav-link">Work</a></li>
+            <li><a href="skills.html" class="nav-link">Skills</a></li>
+            <li><a href="education.html" class="nav-link">Education</a></li>
+            <li><a href="projects.html" class="nav-link">Projects</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+            <li class="nav-item-resume">
+              <a href="VinayNalavade_Resume.pdf" class="nav-link nav-link-resume" download aria-label="Download Resume PDF">
+                <span>Resume</span>
+                <span class="arrow arrow-down" aria-hidden="true">&#8595;</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
         <button id="theme-toggle" class="theme-btn" type="button" aria-label="Switch to dark theme"></button>
-        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-overlay">
-          <span class="menu-bars" aria-hidden="true">
-            <span></span>
-            <span></span>
-            <span></span>
-          </span>
-        </button>
       </div>
     </div>
   </header>
-
-  <!-- Full-Screen Editorial Navigation Overlay -->
-  <nav id="nav-overlay" class="nav-overlay" aria-label="Site Navigation" aria-hidden="true">
-    <div class="container nav-overlay-inner">
-      <div class="overlay-nav-list">
-        <a href="index.html" class="overlay-nav-link" aria-current="page">
-          <span class="overlay-num">01</span>
-          <span class="overlay-title">Home</span>
-          <span class="overlay-trail" aria-hidden="true">Current</span>
-        </a>
-        <a href="experience.html" class="overlay-nav-link">
-          <span class="overlay-num">02</span>
-          <span class="overlay-title">Experience</span>
-          <span class="overlay-trail" aria-hidden="true">&rarr;</span>
-        </a>
-        <a href="work.html" class="overlay-nav-link">
-          <span class="overlay-num">03</span>
-          <span class="overlay-title">Featured Work</span>
-          <span class="overlay-trail" aria-hidden="true">&rarr;</span>
-        </a>
-        <a href="skills.html" class="overlay-nav-link">
-          <span class="overlay-num">04</span>
-          <span class="overlay-title">Technical Skills</span>
-          <span class="overlay-trail" aria-hidden="true">&rarr;</span>
-        </a>
-        <a href="education.html" class="overlay-nav-link">
-          <span class="overlay-num">05</span>
-          <span class="overlay-title">Education & Certifications</span>
-          <span class="overlay-trail" aria-hidden="true">&rarr;</span>
-        </a>
-        <a href="projects.html" class="overlay-nav-link">
-          <span class="overlay-num">06</span>
-          <span class="overlay-title">Independent Projects</span>
-          <span class="overlay-trail" aria-hidden="true">&rarr;</span>
-        </a>
-        <a href="#contact" class="overlay-nav-link">
-          <span class="overlay-num">07</span>
-          <span class="overlay-title">Contact</span>
-          <span class="overlay-trail" aria-hidden="true">&rarr;</span>
-        </a>
-      </div>
-
-      <div class="overlay-footer">
-        <div class="overlay-socials">
-          <a href="VinayNalavade_Resume.pdf" class="btn btn-outline btn-sm" download>
-            <span>Resume (PDF)</span>
-            <span class="arrow arrow-down" aria-hidden="true">&#8595;</span>
-          </a>
-          <a href="https://www.linkedin.com/in/vinaynalavade/" class="overlay-meta-link" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
-          <a href="https://github.com/vinaynalavade" class="overlay-meta-link" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
-          <a href="mailto:vinaynalavade0704@gmail.com" class="overlay-meta-link">vinaynalavade0704@gmail.com</a>
-        </div>
-        <span class="overlay-meta-link">Pune, India</span>
-      </div>
-    </div>
-  </nav>
 
   <main id="main-content">
 
     <!-- HERO -->
     <section class="hero">
       <div class="container">
-        <div class="hero-status-bar anim-in">
-          <div class="current-status" aria-label="Current Professional Status">
-            <span class="status-dot" aria-hidden="true"></span>
-            <span class="status-label">Currently at</span>
-            <span class="status-company">Simplify Healthcare</span>
-            <span class="status-sep" aria-hidden="true">&middot;</span>
-            <span class="status-role">Quality Analyst &middot; December 2026 — Present</span>
+        <div class="hero-status-bar">
+          <div class="current-status mask-line mask-d0" aria-label="Current Professional Status">
+            <span class="mask-inner current-status-inner">
+              <span class="status-lead">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span class="status-label">Currently at</span>
+                <span class="status-company">Simplify Healthcare</span>
+              </span>
+              <span class="status-sep status-sep-desktop" aria-hidden="true">&middot;</span>
+              <span class="status-detail">
+                <span class="status-role">Quality Analyst</span>
+                <span class="status-sep" aria-hidden="true">&middot;</span>
+                <span class="status-period">December 2026 — Present</span>
+              </span>
+            </span>
           </div>
-          <span class="hero-loc">Pune, India</span>
+          <span class="hero-loc anim-in anim-d1">Pune, India</span>
         </div>
 
         <div class="hero-grid">
-          <div>
-            <p class="hero-eyebrow anim-in anim-d1">Quality Assurance Engineer</p>
-            <h1 class="hero-name anim-in anim-d2">Vinay Nalavade</h1>
-            <p class="hero-lead anim-in anim-d3">
-              Building confidence in software through thoughtful testing, automation and reliable quality engineering.
+          <div class="hero-copy-col">
+            <p class="hero-eyebrow mask-line mask-d1">
+              <span class="mask-inner">Quality Assurance Engineer</span>
+            </p>
+            <h1 class="hero-name">
+              <span class="mask-line mask-d1"><span class="mask-inner">Vinay</span></span>
+              <span class="mask-line mask-d2"><span class="mask-inner">Nalavade</span></span>
+            </h1>
+            <p class="hero-lead mask-line mask-d3">
+              <span class="mask-inner">Building confidence in software through thoughtful testing, automation and reliable quality engineering.</span>
             </p>
 
             <div class="hero-actions anim-in anim-d4">
@@ -196,13 +167,21 @@
             </div>
           </div>
 
-          <figure class="hero-media anim-portrait">
-            <div class="portrait-frame">
-              <img src="assets/vinay-profile.jpg" alt="Portrait of Vinay Nalavade" width="720" height="900" loading="eager" decoding="async">
+          <figure class="hero-media">
+            <div class="hero-portrait-stage">
+              <div class="hero-portrait-mat">
+                <div class="portrait-frame portrait-curtain">
+                  <img src="assets/vinay-headshot.jpg" alt="Professional studio portrait of Vinay Nalavade in a dark suit and tie" width="1000" height="1251" fetchpriority="high" decoding="async">
+                </div>
+              </div>
             </div>
-            <figcaption class="portrait-caption">
-              <span>Vinay Nalavade</span>
-              <span>QA Engineering</span>
+            <figcaption class="portrait-caption anim-in anim-d4">
+              <span class="caption-name">Vinay Nalavade</span>
+              <span class="caption-rule" aria-hidden="true"></span>
+              <span class="caption-swap">
+                <span class="caption-default">QA Engineering</span>
+                <span class="caption-alt" aria-hidden="true">Built on curiosity</span>
+              </span>
             </figcaption>
           </figure>
         </div>
@@ -212,7 +191,7 @@
     <!-- ESSENTIAL OVERVIEW STRIP -->
     <section class="section-plain" aria-label="Professional Overview">
       <div class="container">
-        <div class="overview-strip" data-reveal>
+        <div class="overview-strip" data-reveal-group>
           <div class="overview-item">
             <span class="overview-key">Experience</span>
             <span class="overview-val">Nearly 4 years in software QA</span>
@@ -248,7 +227,7 @@
             </p>
           </div>
 
-          <nav class="directory" aria-label="Portfolio sections">
+          <nav class="directory" aria-label="Portfolio sections" data-reveal-group>
             <a href="experience.html" class="directory-row">
               <span class="directory-idx">01</span>
               <span class="directory-title">Experience</span>
@@ -289,7 +268,7 @@
     </section>
 
     <!-- GLOBAL CONTACT BAND -->
-    <section id="contact" class="contact-band" aria-labelledby="contact-heading">
+    <section id="contact" class="contact-band" data-rule aria-labelledby="contact-heading">
       <div class="container">
         <div class="rail-grid" data-reveal>
           <div>
@@ -361,8 +340,11 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-brand">
-        <strong>Vinay Nalavade</strong> &middot; Quality Assurance Engineer &middot; &copy; 2026
+      <div class="footer-left">
+        <div class="footer-brand">
+          <strong>Vinay Nalavade</strong> &middot; Quality Assurance Engineer &middot; &copy; 2026
+        </div>
+        <button type="button" class="footer-shortcut-hint" data-open-shortcuts aria-label="Show keyboard shortcuts" aria-controls="shortcut-popover" title="Keyboard shortcuts">?</button>
       </div>
       <nav class="footer-nav" aria-label="Footer Navigation">
         <a href="index.html">Home</a>
@@ -371,6 +353,10 @@
         <a href="skills.html">Skills</a>
         <a href="education.html">Education</a>
         <a href="projects.html">Independent Projects</a>
+        <a href="#main-content" class="footer-top-link" data-scroll-top aria-label="Back to top">
+          <span>Top</span>
+          <span class="arrow arrow-up" aria-hidden="true">&uarr;</span>
+        </a>
       </nav>
     </div>
   </footer>

@@ -12,16 +12,16 @@ I am a Quality Analyst with experience in manual testing, automation testing, AP
 
 ## Portfolio Sections
 
-All pages share a global header, navigation overlay, contact section, and footer.
+All pages share a global sticky horizontal navigation bar (horizontally scrollable on narrow mobile screens), an understated `← Back` link on internal pages, a structured contact section, and a footer.
 
 | Section | Location | Description |
 | :--- | :--- | :--- |
-| Home | `index.html` | Minimal entry page showing my current role, concise introduction, portrait, overview strip, and direct links to each dedicated page. |
-| Experience | `experience.html` | Chronological employment history across healthcare, banking, life insurance, and retail e-commerce. |
-| Featured Work | `work.html` | Case studies covering the Loan Origination System (LOS), Commission Validation Automation, E-Commerce Order Management System (OMS), and my open-source Selenium Java Automation Framework, with a sticky jump index. |
+| Home | `index.html` | Minimal entry page showing my current role, concise introduction, studio portrait, compact overview strip, and direct links to each dedicated page. |
+| Experience | `experience.html` | Chronological employment history across healthcare, banking, life insurance, and retail e-commerce with a scroll-linked career timeline spine. |
+| Featured Work | `work.html` | Case studies led by the open-source Selenium Java Automation Framework, followed by the Loan Origination System (LOS), Commission Validation Automation, and E-Commerce Order Management System (OMS), with a sticky jump index and sliding active indicator. |
 | Technical Skills | `skills.html` | Categorized index of automation, API, manual testing, database/validation, tooling, and reporting skills without arbitrary proficiency scores. |
 | Education & Certifications | `education.html` | Academic degrees (B.Tech in Computer Science & Engineering, Diploma in Computer Technology) and completed/ongoing training. |
-| Independent Projects | `projects.html` | Personal software work kept separate from employer projects, featuring Leaf (an offline-first Android expense tracker built with AI-assisted implementation) and a link to the QA automation repository. |
+| Independent Projects | `projects.html` | Personal software work kept separate from employer projects, featuring Leaf (an offline-first Android expense tracker built with AI-assisted implementation) alongside a candid portrait and a link to the QA automation repository. |
 | Contact | `#contact` on all main pages | Structured rows for Email (with independent copy button), LinkedIn, GitHub, Phone, Location, and Resume download. |
 
 A styled fallback page (`404.html`) is included for missing paths and links back to Home and Featured Work.
@@ -30,10 +30,10 @@ A styled fallback page (`404.html`) is included for missing paths and links back
 
 ### Website Development Technologies
 
-- **HTML5:** Semantic landmarks, relative multi-page navigation, Open Graph and Twitter metadata, Schema.org `Person` JSON-LD on `index.html`, and ARIA attributes.
-- **CSS3:** Custom properties for design tokens, unified `260px` editorial rail grid, responsive breakpoints down to mobile widths, native cross-document `@view-transition`, and `prefers-reduced-motion` support.
-- **Vanilla JavaScript (`script.js`):** Theme persistence via `localStorage`, sticky header scroll state, accessible full-screen navigation overlay with focus trapping, `IntersectionObserver` scroll reveals (with a visibility fallback), case-study scroll spy, and clipboard copy feedback.
-- **Fonts & Assets:** `Manrope` and `JetBrains Mono` loaded via Google Fonts, paired with theme-aware SVG favicons (`favicon-light.svg`, `favicon-dark.svg`) and a local profile image (`assets/vinay-profile.jpg`).
+- **HTML5:** Semantic landmarks, relative multi-page navigation, Open Graph and Twitter metadata, Schema.org `Person` JSON-LD on `index.html`, theme-color sync, and ARIA attributes including polite live announcements.
+- **CSS3:** Custom properties for design tokens and motion curves, unified `260px` editorial rail grid, responsive breakpoints, `text-wrap: balance/pretty`, `tabular-nums`, native cross-document `@view-transition`, print stylesheet, and `prefers-reduced-motion` support.
+- **Vanilla JavaScript (`script.js`):** Theme persistence via `localStorage`, single `rAF`-throttled scroll engine (header state, reading-progress bar, back-to-top, subtle desktop hero depth, career timeline spine), safe same-origin `← Back` navigation, mobile nav scroll edge fade, `IntersectionObserver` reveals, case-study scroll spy + count-up metrics, clipboard copy feedback, and keyboard shortcuts (`?`, `T`, `G`-chords).
+- **Fonts & Assets:** `Newsreader` (editorial serif display & headings) and `Source Sans 3` (humanist sans body, navigation & UI) via Google Fonts — open-source SIL-OFL alternatives matching the requested Anthropic Serif & Anthropic Sans pairing (which are proprietary brand fonts), light/dark SVG favicons (`favicon-light.svg`, `favicon-dark.svg`), studio headshot (`assets/vinay-headshot.jpg`), and candid outdoor portrait (`assets/vinay-profile.jpg`).
 - **Build / Runtime Dependencies:** None.
 
 ### Professional QA Tools & Technologies
@@ -49,21 +49,21 @@ These are the professional skills documented within the portfolio content (not d
 
 ## Key Features
 
-- **Responsive layouts:** Consistent container width, gutters, and vertical alignment across desktop, tablet, and mobile breakpoints with stacked layouts on narrow screens.
-- **Minimal editorial design:** Warm neutral paper palette (`#f7f6f2`), deep charcoal typography (`#161614`), hairline dividers, and a restrained forest-green accent (`#1f4b3f`).
-- **Accessible navigation overlay:** Stacked two-line `Vinay / Nalavade` wordmark paired with a minimal three-line menu trigger that transforms into a close icon across all viewports. Supports `Escape` dismissal, `Tab` / `Shift+Tab` focus trapping, `aria-expanded` / `aria-hidden` state updates, and `aria-current="page"` indicators.
-- **Light and dark themes:** Defaults to light mode with an optional warm obsidian dark theme (`#11110f` with `#82baa7` accent). An inline script in `<head>` restores the saved `portfolio_theme` preference before paint.
-- **Custom interaction states:** Removes Chrome/WebKit default blue tap highlights (`-webkit-tap-highlight-color: transparent`), explicitly styles `:link`, `:visited`, `:hover`, `:active`, and `:focus-visible` states across all anchors and buttons, and sets `color-scheme` per theme.
-- **Structured contact section:** Separate hairline-divided rows for Email, LinkedIn, GitHub, Phone, and Location to prevent link crowding, with an independent email Copy button displaying inline `Copied` feedback.
-- **Resume PDF access:** Direct download links to `VinayNalavade_Resume.pdf` inside the navigation overlay and every page's contact section.
-- **SEO metadata and sitemap:** Canonical URLs, meta descriptions, Open Graph and Twitter tags on all six main pages, Schema.org structured data on `index.html`, `robots.txt`, and `sitemap.xml`.
-- **Reduced-motion support:** Disables animations, transitions, and smooth scrolling when `prefers-reduced-motion: reduce` is enabled, and guarantees content remains visible if JavaScript is unavailable or delayed.
+- **Permanent responsive navigation:** Stacked `Vinay / Nalavade` wordmark paired with `Home`, `Experience`, `Work`, `Skills`, `Education`, `Projects`, `Contact`, and `Resume ↓`, plus a theme toggle. On narrow screens (`<= 900px`), links sit inside a clean horizontally scrollable row with a dynamic right-edge fade cue.
+- **Internal back navigation:** Understated `← Back` link on every internal page using same-origin browser history with a safe fallback to `index.html`.
+- **Dual editorial photography:** Studio suit headshot (`assets/vinay-headshot.jpg`) anchors the homepage hero, while the candid outdoor portrait (`assets/vinay-profile.jpg`) accompanies Independent Projects.
+- **Motion choreography:** Masked typographic hero reveals, synchronized curtain portrait unveil, scroll-linked hero depth (desktop only), progressive career timeline spine, case-study staggered reveals and tabular metric count-up, reading-progress bar, and cross-document View Transitions.
+- **Light and dark themes:** Warm neutral paper default (`#f7f6f2`, `#161614` ink, `#1f4b3f` forest accent) with an optional warm obsidian dark theme (`#11110f`, `#82baa7` accent), synced with `<meta name="theme-color">` and restored before paint.
+- **Interaction polish & accessibility:** Removed default blue tap highlights, explicit `:link`/`:visited`/`:hover`/`:active`/`:focus-visible` states, hover-safe touch guards, polite `aria-live` status announcements, keyboard shortcuts popover (`?`), focus management, print stylesheet, and full `prefers-reduced-motion` support.
+- **Structured contact & resume:** Hairline-divided contact rows for Email (with inline `Copied ✓` button), LinkedIn, GitHub, Phone, Location, and direct PDF download (`VinayNalavade_Resume.pdf`).
+- **SEO & discoverability:** Canonical URLs, meta descriptions, Open Graph and Twitter metadata, Schema.org `Person` JSON-LD, `robots.txt`, and `sitemap.xml`.
 
 ## Project Structure
 
 ```text
 vinay-portfolio/
 ├── assets/
+│   ├── vinay-headshot.jpg
 │   └── vinay-profile.jpg
 ├── .gitignore
 ├── 404.html
@@ -97,7 +97,7 @@ Then open `http://localhost:8000` in your browser.
 
 ## Deployment
 
-The repository contains static files meant to be served directly from the root directory with no build command or output folder.
+The repository contains static files served directly from the root directory with no build command or output folder.
 
 - Canonical URLs, `robots.txt`, and `sitemap.xml` are configured for `https://vinaynalavade.netlify.app/`.
 - No `netlify.toml`, `_redirects`, `CNAME`, or `.github/` workflow files are checked into this repository, so hosting and deployment triggers are managed externally through the hosting platform.

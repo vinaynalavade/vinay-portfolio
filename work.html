@@ -6,22 +6,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Featured Projects &amp; Case Studies — Vinay Nalavade</title>
   <meta name="description"
-    content="Detailed QA case studies by Vinay Nalavade: Loan Origination System (LOS), Commission Validation Automation, E-Commerce Order Management System (OMS), and Selenium Java Automation Framework.">
+    content="Detailed QA case studies by Vinay Nalavade: Selenium Java Automation Framework, Loan Origination System (LOS), Commission Validation Automation, and E-Commerce Order Management System (OMS).">
   <link rel="canonical" href="https://vinaynalavade.netlify.app/work.html">
   <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#f7f6f2">
 
   <meta property="og:title" content="Featured Projects &amp; Case Studies — Vinay Nalavade">
   <meta property="og:description"
-    content="QA engineering case studies across banking, insurance reconciliation, retail e-commerce, and Selenium Java test automation.">
+    content="Selenium Java test automation framework and QA engineering case studies across banking, insurance reconciliation, and retail e-commerce.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://vinaynalavade.netlify.app/work.html">
-  <meta property="og:image" content="https://vinaynalavade.netlify.app/assets/vinay-profile.jpg">
+  <meta property="og:image" content="https://vinaynalavade.netlify.app/assets/vinay-headshot.jpg">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Featured Projects &amp; Case Studies — Vinay Nalavade">
   <meta name="twitter:description"
-    content="QA engineering case studies across banking, insurance reconciliation, retail e-commerce, and Selenium Java test automation.">
-  <meta name="twitter:image" content="https://vinaynalavade.netlify.app/assets/vinay-profile.jpg">
+    content="Selenium Java test automation framework and QA engineering case studies across banking, insurance reconciliation, and retail e-commerce.">
+  <meta name="twitter:image" content="https://vinaynalavade.netlify.app/assets/vinay-headshot.jpg">
 
   <script>
     (function () {
@@ -38,7 +39,7 @@
   <link rel="icon" type="image/svg+xml" href="favicon-dark.svg" media="(prefers-color-scheme: dark)">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 
@@ -52,85 +53,48 @@
         <span class="wordmark-last">Nalavade</span>
       </a>
 
-      <div class="nav-controls">
+      <div class="nav-right">
+        <nav class="nav-primary" aria-label="Primary Navigation">
+          <ul class="nav-links">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="experience.html" class="nav-link">Experience</a></li>
+            <li><a href="work.html" class="nav-link" aria-current="page">Work</a></li>
+            <li><a href="skills.html" class="nav-link">Skills</a></li>
+            <li><a href="education.html" class="nav-link">Education</a></li>
+            <li><a href="projects.html" class="nav-link">Projects</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+            <li class="nav-item-resume">
+              <a href="VinayNalavade_Resume.pdf" class="nav-link nav-link-resume" download aria-label="Download Resume PDF">
+                <span>Resume</span>
+                <span class="arrow arrow-down" aria-hidden="true">&#8595;</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
         <button id="theme-toggle" class="theme-btn" type="button" aria-label="Switch to dark theme"></button>
-        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-overlay">
-          <span class="menu-bars" aria-hidden="true">
-            <span></span>
-            <span></span>
-            <span></span>
-          </span>
-        </button>
       </div>
     </div>
   </header>
-
-  <!-- Full-Screen Editorial Navigation Overlay -->
-  <nav id="nav-overlay" class="nav-overlay" aria-label="Site Navigation" aria-hidden="true">
-    <div class="container nav-overlay-inner">
-      <div class="overlay-nav-list">
-        <a href="index.html" class="overlay-nav-link">
-          <span class="overlay-num">01</span>
-          <span class="overlay-title">Home</span>
-          <span class="overlay-trail" aria-hidden="true">&rarr;</span>
-        </a>
-        <a href="experience.html" class="overlay-nav-link">
-          <span class="overlay-num">02</span>
-          <span class="overlay-title">Experience</span>
-          <span class="overlay-trail" aria-hidden="true">&rarr;</span>
-        </a>
-        <a href="work.html" class="overlay-nav-link" aria-current="page">
-          <span class="overlay-num">03</span>
-          <span class="overlay-title">Featured Work</span>
-          <span class="overlay-trail" aria-hidden="true">Current</span>
-        </a>
-        <a href="skills.html" class="overlay-nav-link">
-          <span class="overlay-num">04</span>
-          <span class="overlay-title">Technical Skills</span>
-          <span class="overlay-trail" aria-hidden="true">&rarr;</span>
-        </a>
-        <a href="education.html" class="overlay-nav-link">
-          <span class="overlay-num">05</span>
-          <span class="overlay-title">Education & Certifications</span>
-          <span class="overlay-trail" aria-hidden="true">&rarr;</span>
-        </a>
-        <a href="projects.html" class="overlay-nav-link">
-          <span class="overlay-num">06</span>
-          <span class="overlay-title">Independent Projects</span>
-          <span class="overlay-trail" aria-hidden="true">&rarr;</span>
-        </a>
-        <a href="#contact" class="overlay-nav-link">
-          <span class="overlay-num">07</span>
-          <span class="overlay-title">Contact</span>
-          <span class="overlay-trail" aria-hidden="true">&rarr;</span>
-        </a>
-      </div>
-
-      <div class="overlay-footer">
-        <div class="overlay-socials">
-          <a href="VinayNalavade_Resume.pdf" class="btn btn-outline btn-sm" download>
-            <span>Resume (PDF)</span>
-            <span class="arrow arrow-down" aria-hidden="true">&#8595;</span>
-          </a>
-          <a href="https://www.linkedin.com/in/vinaynalavade/" class="overlay-meta-link" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
-          <a href="https://github.com/vinaynalavade" class="overlay-meta-link" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
-          <a href="mailto:vinaynalavade0704@gmail.com" class="overlay-meta-link">vinaynalavade0704@gmail.com</a>
-        </div>
-        <span class="overlay-meta-link">Pune, India</span>
-      </div>
-    </div>
-  </nav>
 
   <main id="main-content">
 
     <!-- PAGE HERO -->
     <section class="page-hero">
       <div class="container">
+        <div class="back-nav anim-in">
+          <a href="index.html" class="back-link" data-back-link aria-label="Go back to previous page or home">
+            <span class="arrow arrow-left" aria-hidden="true">&larr;</span>
+            <span>Back</span>
+          </a>
+        </div>
         <div class="eyebrow anim-in">
           <span class="eyebrow-num">02</span>
           <span>Featured Projects &amp; Case Studies</span>
         </div>
-        <h1 class="page-hero-title anim-in anim-d1">Selected QA work.</h1>
+        <h1 class="page-hero-title">
+          <span class="mask-line mask-d1"><span class="mask-inner">Selected QA work.</span></span>
+        </h1>
         <p class="page-hero-lead anim-in anim-d2">
           Detailed look at the banking, insurance, e-commerce, and automation framework work I have contributed to — covering scope, approach, validation methods, and verified outcomes.
         </p>
@@ -138,7 +102,7 @@
     </section>
 
     <!-- CASE STUDIES ON MASTER 260PX RAIL -->
-    <section class="section">
+    <section class="section" data-rule>
       <div class="container">
         <div class="rail-grid">
 
@@ -146,20 +110,77 @@
           <aside class="case-nav-sticky" aria-label="Case study navigation">
             <p class="case-nav-title">Index</p>
             <nav class="case-nav-list">
-              <a href="#los" class="case-nav-link is-active"><span>01</span><span>Loan Origination (LOS)</span></a>
-              <a href="#commission" class="case-nav-link"><span>02</span><span>Commission Validation</span></a>
-              <a href="#oms" class="case-nav-link"><span>03</span><span>E-Commerce OMS</span></a>
-              <a href="#framework" class="case-nav-link"><span>04</span><span>Selenium Framework</span></a>
+              <a href="#framework" class="case-nav-link is-active"><span>01</span><span>Selenium Framework</span></a>
+              <a href="#los" class="case-nav-link"><span>02</span><span>Loan Origination (LOS)</span></a>
+              <a href="#commission" class="case-nav-link"><span>03</span><span>Commission Validation</span></a>
+              <a href="#oms" class="case-nav-link"><span>04</span><span>E-Commerce OMS</span></a>
             </nav>
           </aside>
 
           <!-- Right Column -->
           <div>
 
-            <!-- 01 LOS -->
-            <article id="los" class="case-study" data-reveal>
+            <!-- 01 Selenium Framework -->
+            <article id="framework" class="case-study" data-reveal>
               <div class="case-meta">
                 <span class="case-num">Case Study 01</span>
+                <span>Test Automation</span>
+                <span>Open-Source Repository</span>
+              </div>
+              <h2 class="case-title">Selenium Java Automation Framework</h2>
+              <p class="case-lead">
+                A reusable web UI automation framework I independently designed and built from scratch to keep Selenium test suites structured, readable, and easy to maintain.
+              </p>
+
+              <div class="case-details">
+                <div class="case-detail-row">
+                  <div class="case-detail-label">Architecture</div>
+                  <div class="case-detail-body">
+                    Built around the <strong>Page Object Model (POM)</strong> so page locators and interactions stay separate from test scripts. Includes a reusable <code>BasePage</code>, a <code>BaseTest</code> lifecycle setup, and a <code>DriverFactory</code> class to manage WebDriver initialization cleanly.
+                  </div>
+                </div>
+                <div class="case-detail-row">
+                  <div class="case-detail-label">Execution &amp; Data</div>
+                  <div class="case-detail-body">
+                    <ul>
+                      <li>Dependencies and project build managed with <strong>Maven</strong>.</li>
+                      <li>Test execution and suite organization handled via <strong>TestNG</strong>.</li>
+                      <li>Reusable explicit wait utilities to reduce flakiness from timing issues.</li>
+                      <li>Externalized test data loaded from <strong>JSON</strong> files.</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="case-detail-row">
+                  <div class="case-detail-label">Reporting &amp; Debugging</div>
+                  <div class="case-detail-body">
+                    Integrated <strong>Extent Reports</strong> for readable execution summaries alongside a <strong>TestNG listener</strong> that automatically captures screenshots when a test fails. Version-controlled with Git and hosted on GitHub.
+                  </div>
+                </div>
+                <div class="case-detail-row">
+                  <div class="case-detail-label">Scope Note</div>
+                  <div class="case-detail-body">
+                    Items such as parallel/cross-browser execution, API automation integration, CI/CD pipelines, Log4j2 logging, and Docker execution are documented as planned future enhancements in the repository README — not claimed as currently built features.
+                  </div>
+                </div>
+                <div class="case-detail-row">
+                  <div class="case-detail-label">Tools &amp; Stack</div>
+                  <div class="case-detail-body">Java &middot; Selenium WebDriver &middot; TestNG &middot; Maven &middot; Page Object Model &middot; Extent Reports &middot; JSON &middot; Git &middot; GitHub</div>
+                </div>
+              </div>
+
+              <div class="case-footer-bar">
+                <span class="case-repo-label">vinaynalavade/qa-automation-framework</span>
+                <a href="https://github.com/vinaynalavade/qa-automation-framework" class="btn btn-outline btn-sm" target="_blank" rel="noopener noreferrer">
+                  <span>View Framework on GitHub</span>
+                  <span class="arrow arrow-diag" aria-hidden="true">&#8599;</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- 02 LOS -->
+            <article id="los" class="case-study" data-reveal>
+              <div class="case-meta">
+                <span class="case-num">Case Study 02</span>
                 <span>Banking Domain</span>
                 <span>Enterprise Web Application</span>
               </div>
@@ -219,10 +240,10 @@
               </div>
             </article>
 
-            <!-- 02 Commission Validation -->
+            <!-- 03 Commission Validation -->
             <article id="commission" class="case-study" data-reveal>
               <div class="case-meta">
-                <span class="case-num">Case Study 02</span>
+                <span class="case-num">Case Study 03</span>
                 <span>Insurance Domain</span>
                 <span>ICICI Prudential Life Insurance</span>
               </div>
@@ -268,10 +289,10 @@
               </div>
             </article>
 
-            <!-- 03 OMS -->
+            <!-- 04 OMS -->
             <article id="oms" class="case-study" data-reveal>
               <div class="case-meta">
-                <span class="case-num">Case Study 03</span>
+                <span class="case-num">Case Study 04</span>
                 <span>Retail Domain</span>
                 <span>Web Application Testing</span>
               </div>
@@ -314,70 +335,13 @@
               </div>
             </article>
 
-            <!-- 04 Selenium Framework -->
-            <article id="framework" class="case-study" data-reveal>
-              <div class="case-meta">
-                <span class="case-num">Case Study 04</span>
-                <span>Test Automation</span>
-                <span>Open-Source Repository</span>
-              </div>
-              <h2 class="case-title">Selenium Java Automation Framework</h2>
-              <p class="case-lead">
-                A reusable web UI automation framework I independently designed and built from scratch to keep Selenium test suites structured, readable, and easy to maintain.
-              </p>
-
-              <div class="case-details">
-                <div class="case-detail-row">
-                  <div class="case-detail-label">Architecture</div>
-                  <div class="case-detail-body">
-                    Built around the <strong>Page Object Model (POM)</strong> so page locators and interactions stay separate from test scripts. Includes a reusable <code>BasePage</code>, a <code>BaseTest</code> lifecycle setup, and a <code>DriverFactory</code> class to manage WebDriver initialization cleanly.
-                  </div>
-                </div>
-                <div class="case-detail-row">
-                  <div class="case-detail-label">Execution &amp; Data</div>
-                  <div class="case-detail-body">
-                    <ul>
-                      <li>Dependencies and project build managed with <strong>Maven</strong>.</li>
-                      <li>Test execution and suite organization handled via <strong>TestNG</strong>.</li>
-                      <li>Reusable explicit wait utilities to reduce flakiness from timing issues.</li>
-                      <li>Externalized test data loaded from <strong>JSON</strong> files.</li>
-                    </ul>
-                  </div>
-                </div>
-                <div class="case-detail-row">
-                  <div class="case-detail-label">Reporting &amp; Debugging</div>
-                  <div class="case-detail-body">
-                    Integrated <strong>Extent Reports</strong> for readable execution summaries alongside a <strong>TestNG listener</strong> that automatically captures screenshots when a test fails. Version-controlled with Git and hosted on GitHub.
-                  </div>
-                </div>
-                <div class="case-detail-row">
-                  <div class="case-detail-label">Scope Note</div>
-                  <div class="case-detail-body">
-                    Items such as parallel/cross-browser execution, API automation integration, CI/CD pipelines, Log4j2 logging, and Docker execution are documented as planned future enhancements in the repository README — not claimed as currently built features.
-                  </div>
-                </div>
-                <div class="case-detail-row">
-                  <div class="case-detail-label">Tools &amp; Stack</div>
-                  <div class="case-detail-body">Java &middot; Selenium WebDriver &middot; TestNG &middot; Maven &middot; Page Object Model &middot; Extent Reports &middot; JSON &middot; Git &middot; GitHub</div>
-                </div>
-              </div>
-
-              <div class="case-footer-bar">
-                <span class="case-repo-label">vinaynalavade/qa-automation-framework</span>
-                <a href="https://github.com/vinaynalavade/qa-automation-framework" class="btn btn-outline btn-sm" target="_blank" rel="noopener noreferrer">
-                  <span>View Framework on GitHub</span>
-                  <span class="arrow arrow-diag" aria-hidden="true">&#8599;</span>
-                </a>
-              </div>
-            </article>
-
           </div>
         </div>
       </div>
     </section>
 
     <!-- CHAPTER NAVIGATION -->
-    <section class="chapter-band" aria-label="Next page">
+    <section class="chapter-band" data-rule aria-label="Next page">
       <div class="container">
         <div class="chapter-link-row">
           <span class="eyebrow">Next Page</span>
@@ -390,7 +354,7 @@
     </section>
 
     <!-- GLOBAL CONTACT BAND -->
-    <section id="contact" class="contact-band" aria-labelledby="contact-heading">
+    <section id="contact" class="contact-band" data-rule aria-labelledby="contact-heading">
       <div class="container">
         <div class="rail-grid" data-reveal>
           <div>
@@ -462,8 +426,11 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-brand">
-        <strong>Vinay Nalavade</strong> &middot; Quality Assurance Engineer &middot; &copy; 2026
+      <div class="footer-left">
+        <div class="footer-brand">
+          <strong>Vinay Nalavade</strong> &middot; Quality Assurance Engineer &middot; &copy; 2026
+        </div>
+        <button type="button" class="footer-shortcut-hint" data-open-shortcuts aria-label="Show keyboard shortcuts" aria-controls="shortcut-popover" title="Keyboard shortcuts">?</button>
       </div>
       <nav class="footer-nav" aria-label="Footer Navigation">
         <a href="index.html">Home</a>
@@ -472,6 +439,10 @@
         <a href="skills.html">Skills</a>
         <a href="education.html">Education</a>
         <a href="projects.html">Independent Projects</a>
+        <a href="#main-content" class="footer-top-link" data-scroll-top aria-label="Back to top">
+          <span>Top</span>
+          <span class="arrow arrow-up" aria-hidden="true">&uarr;</span>
+        </a>
       </nav>
     </div>
   </footer>
