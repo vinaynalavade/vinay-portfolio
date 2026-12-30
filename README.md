@@ -12,7 +12,7 @@ I am a Quality Analyst with experience in manual testing, automation testing, AP
 
 ## Portfolio Sections
 
-All pages share a global sticky horizontal navigation bar (horizontally scrollable on narrow mobile screens), an understated `← Back` link on internal pages, a structured contact section, and a footer.
+All pages share a global sticky horizontal navigation bar (horizontally scrollable on narrow mobile screens), an understated `← Back` link on internal pages, a structured contact section, and a minimal footer referencing Leaf.
 
 | Section | Location | Description |
 | :--- | :--- | :--- |
@@ -21,7 +21,7 @@ All pages share a global sticky horizontal navigation bar (horizontally scrollab
 | Featured Work | `work.html` | Case studies led by the open-source Selenium Java Automation Framework, followed by the Loan Origination System (LOS), Commission Validation Automation, and E-Commerce Order Management System (OMS), with a sticky jump index and sliding active indicator. |
 | Technical Skills | `skills.html` | Categorized index of automation, API, manual testing, database/validation, tooling, and reporting skills without arbitrary proficiency scores. |
 | Education & Certifications | `education.html` | Academic degrees (B.Tech in Computer Science & Engineering, Diploma in Computer Technology) and completed/ongoing training. |
-| Independent Projects | `projects.html` | Personal software work kept separate from employer projects, featuring Leaf (an offline-first Android expense tracker built with AI-assisted implementation) alongside a candid portrait and a link to the QA automation repository. |
+| Independent Projects | `projects.html` | Personal software work kept separate from employer projects, featuring [Leaf](https://vinaynalavade.github.io/Leaf/) (a free, open-source, offline-first personal expense tracker built with AI-assisted implementation) alongside a candid portrait and a link to the QA automation repository. |
 | Contact | `#contact` on all main pages | Structured rows for Email (with independent copy button), LinkedIn, GitHub, Phone, Location, and Resume download. |
 
 A styled fallback page (`404.html`) is included for missing paths and links back to Home and Featured Work.

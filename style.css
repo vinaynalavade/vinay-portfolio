@@ -368,6 +368,9 @@ section[id],
 
 .rail-action {
   margin-top: var(--s-5);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
 }
 
 .icon {
@@ -2572,6 +2575,78 @@ a.contact-row-action:focus-visible .arrow-diag {
   color: var(--accent);
   border-color: var(--accent-line);
   background-color: var(--accent-soft);
+}
+
+.footer-project {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.65rem;
+  font-family: var(--font-sans);
+  font-size: var(--fs-xs);
+  color: var(--ink-muted);
+}
+
+.footer-project strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.footer-project-link,
+.footer-project-link:link,
+.footer-project-link:visited {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-weight: 500;
+  color: var(--ink);
+  padding-bottom: 2px;
+  white-space: nowrap;
+  transition: color var(--dur-fast) var(--ease-out);
+}
+
+.footer-project-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background-color: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--dur-base) var(--ease-out);
+}
+
+.footer-project-link:focus-visible {
+  color: var(--accent);
+}
+
+.footer-project-link:focus-visible::after {
+  transform: scaleX(1);
+}
+
+.footer-project-link:focus-visible .arrow-diag {
+  transform: translate(2px, -2px);
+}
+
+.footer-project-link:active {
+  color: var(--accent-hover);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .footer-project-link:hover {
+    color: var(--accent);
+  }
+
+  .footer-project-link:hover::after {
+    transform: scaleX(1);
+  }
+
+  .footer-project-link:hover .arrow-diag {
+    transform: translate(2px, -2px);
+  }
 }
 
 .footer-nav {
