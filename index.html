@@ -72,11 +72,14 @@
         var t = localStorage.getItem('portfolio_theme');
         if (t === 'dark' || t === 'light') {
           document.documentElement.setAttribute('data-theme', t);
+          var m = document.querySelector('meta[name="theme-color"]');
+          if (m) m.setAttribute('content', t === 'dark' ? '#11110f' : '#f7f6f2');
         }
       } catch (e) {}
     })();
   </script>
 
+  <link rel="preload" as="image" href="assets/vinay-hero.png" fetchpriority="high">
   <link rel="icon" type="image/svg+xml" href="favicon-light.svg">
   <link rel="icon" type="image/svg+xml" href="favicon-light.svg" media="(prefers-color-scheme: light)">
   <link rel="icon" type="image/svg+xml" href="favicon-dark.svg" media="(prefers-color-scheme: dark)">
@@ -167,13 +170,9 @@
             </div>
           </div>
 
-          <figure class="hero-media">
-            <div class="hero-portrait-stage">
-              <div class="hero-portrait-mat">
-                <div class="portrait-frame portrait-curtain">
-                  <img src="assets/vinay-headshot.jpg" alt="Professional studio portrait of Vinay Nalavade in a dark suit and tie" width="1000" height="1251" fetchpriority="high" decoding="async">
-                </div>
-              </div>
+          <figure class="hero-media hero-media--cutout">
+            <div class="hero-cutout-stage">
+              <img src="assets/vinay-hero.png" alt="Portrait of Vinay Nalavade in a dark navy suit and tie with arms crossed" class="hero-cutout-img" width="749" height="1106" fetchpriority="high" decoding="async">
             </div>
             <figcaption class="portrait-caption anim-in anim-d4">
               <span class="caption-name">Vinay Nalavade</span>

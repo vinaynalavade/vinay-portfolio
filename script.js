@@ -131,14 +131,9 @@
   backTopBtn.addEventListener('click', scrollToTop);
   document.body.appendChild(backTopBtn);
 
-  document.querySelectorAll('[data-scroll-top]').forEach(function (el) {
-    el.addEventListener('click', function (e) {
-      e.preventDefault();
-      scrollToTop();
-    });
-  });
-
   let scrollTicking = false;
+  let resizeTicking = false;
+  let caseResizeFn = null;
 
   function updateScrollUI() {
     scrollTicking = false;
@@ -187,9 +182,21 @@
     }
   }
 
+  function onResize() {
+    if (!resizeTicking) {
+      resizeTicking = true;
+      window.requestAnimationFrame(function () {
+        resizeTicking = false;
+        updateScrollUI();
+        syncNavFade();
+        if (caseResizeFn) caseResizeFn();
+      });
+    }
+  }
+
   updateScrollUI();
   window.addEventListener('scroll', onScroll, { passive: true });
-  window.addEventListener('resize', onScroll, { passive: true });
+  window.addEventListener('resize', onResize, { passive: true });
 
   /* ========================================================================
      3. MOBILE NAV SCROLL EDGE FADE & ACTIVE LINK AUTO-CENTER
@@ -213,7 +220,6 @@
     }
     syncNavFade();
     navPrimary.addEventListener('scroll', syncNavFade, { passive: true });
-    window.addEventListener('resize', syncNavFade, { passive: true });
   }
 
   /* ========================================================================
@@ -368,12 +374,12 @@
     }) || spyLinks[0];
     moveCaseIndicator(initialActive);
 
-    window.addEventListener('resize', function () {
+    caseResizeFn = function () {
       const curr = spyLinks.find(function (l) {
         return l.classList.contains('is-active');
       });
       if (curr) moveCaseIndicator(curr);
-    }, { passive: true });
+    };
 
     if ('IntersectionObserver' in window) {
       const studySpy = new IntersectionObserver(
@@ -580,18 +586,17 @@
       obs.disconnect();
     });
     window.removeEventListener('scroll', onScroll);
-    window.removeEventListener('resize', onScroll);
-    window.removeEventListener('resize', syncNavFade);
+    window.removeEventListener('resize', onResize);
     setShortcutsOpen(false);
   });
 
   window.addEventListener('pageshow', function (e) {
     if (!e.persisted) return;
     window.addEventListener('scroll', onScroll, { passive: true });
-    window.addEventListener('resize', onScroll, { passive: true });
-    window.addEventListener('resize', syncNavFade, { passive: true });
+    window.addEventListener('resize', onResize, { passive: true });
     revealAll();
     updateScrollUI();
     syncNavFade();
+    if (caseResizeFn) caseResizeFn();
   });
 })();

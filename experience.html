@@ -17,6 +17,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://vinaynalavade.netlify.app/experience.html">
   <meta property="og:image" content="https://vinaynalavade.netlify.app/assets/vinay-headshot.jpg">
+  <meta property="og:site_name" content="Vinay Nalavade">
+  <meta property="og:locale" content="en_IN">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Experience — Vinay Nalavade">
@@ -30,11 +32,14 @@
         var t = localStorage.getItem('portfolio_theme');
         if (t === 'dark' || t === 'light') {
           document.documentElement.setAttribute('data-theme', t);
+          var m = document.querySelector('meta[name="theme-color"]');
+          if (m) m.setAttribute('content', t === 'dark' ? '#11110f' : '#f7f6f2');
         }
       } catch (e) {}
     })();
   </script>
 
+  <link rel="icon" type="image/svg+xml" href="favicon-light.svg">
   <link rel="icon" type="image/svg+xml" href="favicon-light.svg" media="(prefers-color-scheme: light)">
   <link rel="icon" type="image/svg+xml" href="favicon-dark.svg" media="(prefers-color-scheme: dark)">
   <link rel="preconnect" href="https://fonts.googleapis.com">
